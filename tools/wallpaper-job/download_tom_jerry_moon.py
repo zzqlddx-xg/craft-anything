@@ -16,10 +16,13 @@ from PIL import Image
 
 NOTE_ID = '6b152c8f0000000015025c81'
 SHORT_URL = 'https://xhslink.cn/o/2wsw4nH5b3k'
+XSEC_TOKEN = 'CBBkWyQMwLeV4_dAw5ZQsdRApFOOCxE-pKIbLCLhl64To='
 PAGE_URLS = [
-    f'https://www.rednote.com/explore/{NOTE_ID}',
+    f'https://www.xiaohongshu.com/explore/{NOTE_ID}?xsec_token={XSEC_TOKEN}&xsec_source=pc_share',
+    f'https://www.rednote.com/explore/{NOTE_ID}?xsec_token={XSEC_TOKEN}&xsec_source=pc_share',
+    f'https://www.rednote.com/discovery/item/{NOTE_ID}?xsec_token={XSEC_TOKEN}&xsec_source=app_share',
     f'https://www.xiaohongshu.com/explore/{NOTE_ID}',
-    f'https://www.rednote.com/discovery/item/{NOTE_ID}',
+    f'https://www.rednote.com/explore/{NOTE_ID}',
 ]
 ROOT = Path('deliveries/tom-jerry-moon')
 LIMIT = 12 * 1024 * 1024
@@ -46,7 +49,12 @@ def fetch_page():
     for url in PAGE_URLS:
         try:
             with request(url) as response:
+                status = response.status
                 html = response.read(6 * 1024 * 1024).decode('utf-8', 'replace')
+            title = re.search(r'<title[^>]*>(.*?)</title>', html, re.S)
+            print(f'page {status} {len(html)}B title={title.group(1)[:60] if title else None} '
+                  f'initial_state={"__INITIAL_STATE__" in html} '
+                  f'markers={html.count("notes_pre_post")}', flush=True)
             if 'notes_pre_post' in html:
                 print(f'page ok: {url}', flush=True)
                 return url, html
