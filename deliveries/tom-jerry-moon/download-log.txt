@@ -10,10 +10,29 @@ image 1: variant unavailable (HTTPError)
 image 1: variant unavailable (HTTPError)
 image 1: variant unavailable (HTTPError)
 image 1: variant unavailable (HTTPError)
-image 1: variant unavailable (HTTPError)
-Traceback (most recent call last):
-  File "/home/runner/work/craft-anything/craft-anything/tools/wallpaper-job/download_tom_jerry_moon.py", line 176, in <module>
-    main()
-  File "/home/runner/work/craft-anything/craft-anything/tools/wallpaper-job/download_tom_jerry_moon.py", line 151, in main
-    raise RuntimeError(f'no valid image for item {index}')
-RuntimeError: no valid image for item 1
+image 1: 1080x1935, 151784 bytes
+image 2: variant unavailable (HTTPError)
+image 2: variant unavailable (HTTPError)
+image 2: variant unavailable (HTTPError)
+image 2: variant unavailable (HTTPError)
+image 2: variant unavailable (HTTPError)
+image 2: 1080x2339, 208312 bytes
+image 3: variant unavailable (HTTPError)
+image 3: variant unavailable (HTTPError)
+image 3: variant unavailable (HTTPError)
+image 3: variant unavailable (HTTPError)
+image 3: variant unavailable (HTTPError)
+image 3: 1080x2340, 267994 bytes
+image 4: variant unavailable (HTTPError)
+image 4: variant unavailable (HTTPError)
+image 4: variant unavailable (HTTPError)
+image 4: variant unavailable (HTTPError)
+image 4: variant unavailable (HTTPError)
+image 4: 1080x2340, 245230 bytes
+image 5: variant unavailable (HTTPError)
+image 5: variant unavailable (HTTPError)
+image 5: variant unavailable (HTTPError)
+image 5: variant unavailable (HTTPError)
+image 5: variant unavailable (HTTPError)
+image 5: 1080x2340, 257338 bytes
+total 1130658 bytes in 5 files

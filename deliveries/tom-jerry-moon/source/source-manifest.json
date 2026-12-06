@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "note_id": "6b152c8f0000000015025c81",
+  "short_url": "https://xhslink.cn/o/2wsw4nH5b3k",
+  "resolved_page": null,
+  "title": "谁懂啊！汤姆和杰瑞的治愈力！",
+  "caption": "海上月是天上月，眼前人是心上人。",
+  "author": "居正智科人工智能科技",
+  "source_caveat": "Public note CDN images fetched without login. These are the largest public variants; not verified as the author master files.",
+  "images": [
+    {
+      "file": "01.webp",
+      "width": 1080,
+      "height": 1935,
+      "bytes": 151784,
+      "md5": "d9f89105b22fffbc1beab538cff92f82",
+      "sha256": "d1833b365516a19f038210b0834ba13e6150c295c9283b6ba8dab09f7f26213c",
+      "source_url": "https://sns-web-i10.rednotecdn.com/202612062202/5c38adc3d08242f7515fa3ad1e8e957d/notes_pre_post/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0!nd_dft_wlteh_webp_3",
+      "quality": "public note CDN render (webp); the bare token is hotlink-blocked and no larger public variant answered"
+    },
+    {
+      "file": "02.webp",
+      "width": 1080,
+      "height": 2339,
+      "bytes": 208312,
+      "md5": "f464e656f5e44f70510d1ad79b75a3f8",
+      "sha256": "86b10482d8b0507aa3aba553532dea65fdd78122be09723b859d7c0660d54126",
+      "source_url": "https://sns-web-i10.rednotecdn.com/202612062202/603c9009525d5ba0bfa57af249bee965/notes_pre_post/1040g3k0328eb6hjcmg305qjkdh5ku501f6iesg8!nd_dft_wlteh_webp_3",
+      "quality": "public note CDN render (webp); the bare token is hotlink-blocked and no larger public variant answered"
+    },
+    {
+      "file": "03.webp",
+      "width": 1080,
+      "height": 2340,
+      "bytes": 267994,
+      "md5": "983aff4fda05330828b8f42cb4d6065c",
+      "sha256": "b78fa23616d463a4186e4ee2853eb603537cf74095fe4f224aca4bb4b1865cea",
+      "source_url": "https://sns-web-i10.rednotecdn.com/202612062202/088814b40302ea2839d58fb23dc990ad/notes_pre_post/1040g3k0328eb6hjcmg3g5qjkdh5ku501jrg9bv0!nd_dft_wlteh_webp_3",
+      "quality": "public note CDN render (webp); the bare token is hotlink-blocked and no larger public variant answered"
+    },
+    {
+      "file": "04.webp",
+      "width": 1080,
+      "height": 2340,
+      "bytes": 245230,
+      "md5": "7ea75500909d434d6326bda87a439ce6",
+      "sha256": "2fdaab48d2bad0a5acf2d2f0cedfab247eba7844ddce4ce6afede91357a3d06f",
+      "source_url": "https://sns-web-i10.rednotecdn.com/202612062202/e877cc916c6d3d1914771d3259f48fcf/notes_pre_post/1040g3k0328eb6hjcmg405qjkdh5ku501cp7flm0!nd_dft_wlteh_webp_3",
+      "quality": "public note CDN render (webp); the bare token is hotlink-blocked and no larger public variant answered"
+    },
+    {
+      "file": "05.webp",
+      "width": 1080,
+      "height": 2340,
+      "bytes": 257338,
+      "md5": "4127bedec36d639cbb721d015b319d0f",
+      "sha256": "e9a8ed4d06a055673bf87eae85aff6ab8dcedc60b07fa6112b624507bfec6673",
+      "source_url": "https://sns-web-i10.rednotecdn.com/202612062202/dc1b3862e8a53908cebcdb773bd1913f/notes_pre_post/1040g3k0328eb6hjcmg4g5qjkdh5ku5015dp84v8!nd_dft_wlteh_webp_3",
+      "quality": "public note CDN render (webp); the bare token is hotlink-blocked and no larger public variant answered"
+    }
+  ]
+}
