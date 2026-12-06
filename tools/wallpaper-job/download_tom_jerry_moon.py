@@ -24,6 +24,15 @@ PAGE_URLS = [
     f'https://www.xiaohongshu.com/explore/{NOTE_ID}',
     f'https://www.rednote.com/explore/{NOTE_ID}',
 ]
+# Image URLs read from the public note page on 2026-12-06 (carousel 1/5).
+# Kept as a fallback because xiaohongshu serves a login wall to datacenter IPs.
+FALLBACK_BASES = [
+    'https://sns-web-i10.rednotecdn.com/202612062202/5c38adc3d08242f7515fa3ad1e8e957d/notes_pre_post/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0',
+    'https://sns-web-i10.rednotecdn.com/202612062202/603c9009525d5ba0bfa57af249bee965/notes_pre_post/1040g3k0328eb6hjcmg305qjkdh5ku501f6iesg8',
+    'https://sns-web-i10.rednotecdn.com/202612062202/088814b40302ea2839d58fb23dc990ad/notes_pre_post/1040g3k0328eb6hjcmg3g5qjkdh5ku501jrg9bv0',
+    'https://sns-web-i10.rednotecdn.com/202612062202/e877cc916c6d3d1914771d3259f48fcf/notes_pre_post/1040g3k0328eb6hjcmg405qjkdh5ku501cp7flm0',
+    'https://sns-web-i10.rednotecdn.com/202612062202/dc1b3862e8a53908cebcdb773bd1913f/notes_pre_post/1040g3k0328eb6hjcmg4g5qjkdh5ku5015dp84v8',
+]
 ROOT = Path('deliveries/tom-jerry-moon')
 LIMIT = 12 * 1024 * 1024
 JOB_LIMIT = 90 * 1024 * 1024
@@ -61,7 +70,9 @@ def fetch_page():
         except Exception as exc:  # network/HTTP failures are expected per mirror
             print(f'page unavailable: {url} ({type(exc).__name__})', flush=True)
             last = exc
-    raise RuntimeError(f'no note page reachable: {last}')
+    print(f'note page not served to this network ({type(last).__name__ if last else "login wall"}); '
+          'falling back to the image URLs read from the public note page', flush=True)
+    return None, ''
 
 
 def tokens_from(html):
@@ -107,9 +118,9 @@ def main():
     source = ROOT / 'source'
     source.mkdir(parents=True, exist_ok=True)
     page_url, html = fetch_page()
-    bases = tokens_from(html)
+    bases = tokens_from(html) if html else []
     if not bases:
-        raise RuntimeError('no note images found in page')
+        bases = FALLBACK_BASES
     print(f'found {len(bases)} unique note images', flush=True)
 
     manifest = {
