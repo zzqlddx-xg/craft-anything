@@ -1,0 +1,72 @@
+<BASE> | ua=mac-chrome | ref=https://www.xiaohongshu.com/ -> HTTP 403
+<BASE> | ua=mac-chrome | ref=https://www.rednote.com/ -> HTTP 403
+<BASE> | ua=mac-chrome | ref=- -> HTTP 403
+<BASE> | ua=iphone | ref=https://www.xiaohongshu.com/ -> HTTP 403
+<BASE> | ua=iphone | ref=https://www.rednote.com/ -> HTTP 403
+<BASE> | ua=iphone | ref=- -> HTTP 403
+<BASE> | ua=none | ref=https://www.xiaohongshu.com/ -> HTTP 403
+<BASE> | ua=none | ref=https://www.rednote.com/ -> HTTP 403
+<BASE> | ua=none | ref=- -> HTTP 403
+<BASE>!nd_dft_wlteh_webp_3 | ua=mac-chrome | ref=https://www.xiaohongshu.com/ -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3 | ua=mac-chrome | ref=https://www.rednote.com/ -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3 | ua=mac-chrome | ref=- -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3 | ua=iphone | ref=https://www.xiaohongshu.com/ -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3 | ua=iphone | ref=https://www.rednote.com/ -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3 | ua=iphone | ref=- -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3 | ua=none | ref=https://www.xiaohongshu.com/ -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3 | ua=none | ref=https://www.rednote.com/ -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3 | ua=none | ref=- -> 200 image/webp 151784B
+<BASE>?imageView2/2/w/2560/format/png | ua=mac-chrome | ref=https://www.xiaohongshu.com/ -> HTTP 403
+<BASE>?imageView2/2/w/2560/format/png | ua=mac-chrome | ref=https://www.rednote.com/ -> HTTP 403
+<BASE>?imageView2/2/w/2560/format/png | ua=mac-chrome | ref=- -> HTTP 403
+<BASE>?imageView2/2/w/2560/format/png | ua=iphone | ref=https://www.xiaohongshu.com/ -> HTTP 403
+<BASE>?imageView2/2/w/2560/format/png | ua=iphone | ref=https://www.rednote.com/ -> HTTP 403
+<BASE>?imageView2/2/w/2560/format/png | ua=iphone | ref=- -> HTTP 403
+<BASE>?imageView2/2/w/2560/format/png | ua=none | ref=https://www.xiaohongshu.com/ -> HTTP 403
+<BASE>?imageView2/2/w/2560/format/png | ua=none | ref=https://www.rednote.com/ -> HTTP 403
+<BASE>?imageView2/2/w/2560/format/png | ua=none | ref=- -> HTTP 403
+<BASE>!nd_dft_wlteh_webp_3?imageView2/2/w/2560/format/png | ua=mac-chrome | ref=https://www.xiaohongshu.com/ -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3?imageView2/2/w/2560/format/png | ua=mac-chrome | ref=https://www.rednote.com/ -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3?imageView2/2/w/2560/format/png | ua=mac-chrome | ref=- -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3?imageView2/2/w/2560/format/png | ua=iphone | ref=https://www.xiaohongshu.com/ -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3?imageView2/2/w/2560/format/png | ua=iphone | ref=https://www.rednote.com/ -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3?imageView2/2/w/2560/format/png | ua=iphone | ref=- -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3?imageView2/2/w/2560/format/png | ua=none | ref=https://www.xiaohongshu.com/ -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3?imageView2/2/w/2560/format/png | ua=none | ref=https://www.rednote.com/ -> 200 image/webp 151784B
+<BASE>!nd_dft_wlteh_webp_3?imageView2/2/w/2560/format/png | ua=none | ref=- -> 200 image/webp 151784B
+https://ci.xiaohongshu.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=mac-chrome | ref=https://www.xiaohongshu.com/ -> HTTP 404
+https://ci.xiaohongshu.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=mac-chrome | ref=https://www.rednote.com/ -> HTTP 404
+https://ci.xiaohongshu.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=mac-chrome | ref=- -> HTTP 404
+https://ci.xiaohongshu.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=iphone | ref=https://www.xiaohongshu.com/ -> HTTP 404
+https://ci.xiaohongshu.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=iphone | ref=https://www.rednote.com/ -> HTTP 404
+https://ci.xiaohongshu.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=iphone | ref=- -> HTTP 404
+https://ci.xiaohongshu.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=none | ref=https://www.xiaohongshu.com/ -> HTTP 404
+https://ci.xiaohongshu.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=none | ref=https://www.rednote.com/ -> HTTP 404
+https://ci.xiaohongshu.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=none | ref=- -> HTTP 404
+https://sns-img-bd.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=mac-chrome | ref=https://www.xiaohongshu.com/ -> HTTP 404
+https://sns-img-bd.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=mac-chrome | ref=https://www.rednote.com/ -> HTTP 403
+https://sns-img-bd.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=mac-chrome | ref=- -> HTTP 404
+https://sns-img-bd.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=iphone | ref=https://www.xiaohongshu.com/ -> HTTP 404
+https://sns-img-bd.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=iphone | ref=https://www.rednote.com/ -> HTTP 403
+https://sns-img-bd.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=iphone | ref=- -> HTTP 404
+https://sns-img-bd.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=none | ref=https://www.xiaohongshu.com/ -> HTTP 404
+https://sns-img-bd.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=none | ref=https://www.rednote.com/ -> HTTP 403
+https://sns-img-bd.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=none | ref=- -> HTTP 404
+https://sns-img-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=mac-chrome | ref=https://www.xiaohongshu.com/ -> HTTP 404
+https://sns-img-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=mac-chrome | ref=https://www.rednote.com/ -> HTTP 403
+https://sns-img-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=mac-chrome | ref=- -> HTTP 404
+https://sns-img-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=iphone | ref=https://www.xiaohongshu.com/ -> HTTP 404
+https://sns-img-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=iphone | ref=https://www.rednote.com/ -> HTTP 403
+https://sns-img-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=iphone | ref=- -> HTTP 404
+https://sns-img-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=none | ref=https://www.xiaohongshu.com/ -> HTTP 404
+https://sns-img-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=none | ref=https://www.rednote.com/ -> HTTP 403
+https://sns-img-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0 | ua=none | ref=- -> HTTP 404
+https://sns-webpic-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0?imageView2/2/w/2560/format/png | ua=mac-chrome | ref=https://www.xiaohongshu.com/ -> HTTP 403
+https://sns-webpic-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0?imageView2/2/w/2560/format/png | ua=mac-chrome | ref=https://www.rednote.com/ -> HTTP 403
+https://sns-webpic-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0?imageView2/2/w/2560/format/png | ua=mac-chrome | ref=- -> HTTP 403
+https://sns-webpic-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0?imageView2/2/w/2560/format/png | ua=iphone | ref=https://www.xiaohongshu.com/ -> HTTP 403
+https://sns-webpic-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0?imageView2/2/w/2560/format/png | ua=iphone | ref=https://www.rednote.com/ -> HTTP 403
+https://sns-webpic-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0?imageView2/2/w/2560/format/png | ua=iphone | ref=- -> HTTP 403
+https://sns-webpic-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0?imageView2/2/w/2560/format/png | ua=none | ref=https://www.xiaohongshu.com/ -> HTTP 403
+https://sns-webpic-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0?imageView2/2/w/2560/format/png | ua=none | ref=https://www.rednote.com/ -> HTTP 403
+https://sns-webpic-qc.xhscdn.com/1040g3k0328eb6hjcmg505qjkdh5ku5014vmjcs0?imageView2/2/w/2560/format/png | ua=none | ref=- -> HTTP 403
