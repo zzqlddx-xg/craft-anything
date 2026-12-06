@@ -88,13 +88,15 @@ def tokens_from(html):
 
 
 def candidates(base):
+    # The bare token answers 403 for hotlink protection; the CDN serves the
+    # public render only with one of its transform suffixes attached.
     token = base.rsplit('/', 1)[-1]
     return [
-        base,
-        f'{base}?imageView2/2/w/2560/format/png',
-        f'{base}?imageView2/2/w/1440/format/jpg',
+        base + '!nd_dft_wlteh_webp_3',
+        base + '!nd_dft_wgth_webp_3',
+        base + '!nd_prv_wlteh_webp_3',
+        base + '!nd_whgt_wlteh_webp_3',
         f'https://ci.xiaohongshu.com/{token}?imageView2/2/w/2560/format/png',
-        f'https://sns-img-bd.xhscdn.com/{token}',
         f'https://sns-webpic-qc.xhscdn.com/{token}?imageView2/2/w/2560/format/png',
     ]
 
@@ -163,7 +165,8 @@ def main():
             'md5': hashlib.md5(data).hexdigest(),
             'sha256': hashlib.sha256(data).hexdigest(),
             'source_url': url,
-            'quality': 'public CDN variant, largest available pixels',
+            'quality': ('public note CDN render (webp); the bare token is hotlink-blocked '
+                        'and no larger public variant answered'),
         })
         print(f'image {index}: {width}x{height}, {len(data)} bytes', flush=True)
 
