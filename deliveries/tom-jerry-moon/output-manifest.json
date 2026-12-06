@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "note_id": "6b152c8f0000000015025c81",
+  "count": 10,
+  "images": [
+    {
+      "file": "01-窗前望月.jpg",
+      "local_path": "deliveries/tom-jerry-moon/images-4k/01.jpg",
+      "reference": "source/02.webp",
+      "scene": "窗前眺望海上月（同款构图）",
+      "width": 2160,
+      "height": 4664,
+      "bytes": 2315241,
+      "md5": "7e03e8f8dbc4c9b3a98934958596927d",
+      "native": "704x1520",
+      "upscale": "EDSR x4 tiled super-resolution, resampled to 2160 px wide, 4:4:4 JPEG q95"
+    },
+    {
+      "file": "02-厨房晨光.jpg",
+      "local_path": "deliveries/tom-jerry-moon/images-4k/02.jpg",
+      "reference": "source/01.webp",
+      "scene": "晨光厨房里打招呼",
+      "width": 2160,
+      "height": 4664,
+      "bytes": 2189241,
+      "md5": "acfeaad94624de9cd8a9c4ad51e35989",
+      "native": "704x1520",
+      "upscale": "EDSR x4 tiled super-resolution, resampled to 2160 px wide, 4:4:4 JPEG q95"
+    },
+    {
+      "file": "03-海边骑行.jpg",
+      "local_path": "deliveries/tom-jerry-moon/images-4k/03.jpg",
+      "reference": "source/03.webp",
+      "scene": "海边骑行去旅行",
+      "width": 2160,
+      "height": 4664,
+      "bytes": 2444254,
+      "md5": "49502ac9ddb57376eb8e7198c99c43ba",
+      "native": "704x1520",
+      "upscale": "EDSR x4 tiled super-resolution, resampled to 2160 px wide, 4:4:4 JPEG q95"
+    },
+    {
+      "file": "04-客厅积木.jpg",
+      "local_path": "deliveries/tom-jerry-moon/images-4k/04.jpg",
+      "reference": "source/04.webp",
+      "scene": "客厅灯下玩积木",
+      "width": 2160,
+      "height": 4664,
+      "bytes": 2386095,
+      "md5": "7362ebc381b9a997cad04cd3394990c1",
+      "native": "704x1520",
+      "upscale": "EDSR x4 tiled super-resolution, resampled to 2160 px wide, 4:4:4 JPEG q95"
+    },
+    {
+      "file": "05-山顶牵手.jpg",
+      "local_path": "deliveries/tom-jerry-moon/images-4k/05.jpg",
+      "reference": "source/05.webp",
+      "scene": "山顶云海牵手",
+      "width": 2160,
+      "height": 4664,
+      "bytes": 2251675,
+      "md5": "240010cc3fd1fa10f108aa5d13595911",
+      "native": "704x1520",
+      "upscale": "EDSR x4 tiled super-resolution, resampled to 2160 px wide, 4:4:4 JPEG q95"
+    },
+    {
+      "file": "06-月下小舟.jpg",
+      "local_path": "deliveries/tom-jerry-moon/images-4k/06.jpg",
+      "reference": "source/02.webp",
+      "scene": "月下小舟提灯",
+      "width": 2160,
+      "height": 4664,
+      "bytes": 2615909,
+      "md5": "ea2f2cbfcd2e7bde5e4a5f1f32e8f9c6",
+      "native": "704x1520",
+      "upscale": "EDSR x4 tiled super-resolution, resampled to 2160 px wide, 4:4:4 JPEG q95"
+    },
+    {
+      "file": "07-星空野餐.jpg",
+      "local_path": "deliveries/tom-jerry-moon/images-4k/07.jpg",
+      "reference": "source/02.webp",
+      "scene": "星空草地野餐",
+      "width": 2160,
+      "height": 4664,
+      "bytes": 2504906,
+      "md5": "562bf8c77eb9f5e410796b1dbe37b919",
+      "native": "704x1520",
+      "upscale": "EDSR x4 tiled super-resolution, resampled to 2160 px wide, 4:4:4 JPEG q95"
+    },
+    {
+      "file": "08-屋顶看月.jpg",
+      "local_path": "deliveries/tom-jerry-moon/images-4k/08.jpg",
+      "reference": "source/02.webp",
+      "scene": "屋顶天台看月亮",
+      "width": 2160,
+      "height": 4664,
+      "bytes": 2281466,
+      "md5": "9464bf67a5e6789b1ea84ae2a9b6392b",
+      "native": "704x1520",
+      "upscale": "EDSR x4 tiled super-resolution, resampled to 2160 px wide, 4:4:4 JPEG q95"
+    },
+    {
+      "file": "09-雨夜窗边.jpg",
+      "local_path": "deliveries/tom-jerry-moon/images-4k/09.jpg",
+      "reference": "source/04.webp",
+      "scene": "雨夜窗边共披毯",
+      "width": 2160,
+      "height": 4664,
+      "bytes": 2790978,
+      "md5": "bc5e6733722fe0151224d53af6b1700f",
+      "native": "704x1520",
+      "upscale": "EDSR x4 tiled super-resolution, resampled to 2160 px wide, 4:4:4 JPEG q95"
+    },
+    {
+      "file": "10-灯塔守夜.jpg",
+      "local_path": "deliveries/tom-jerry-moon/images-4k/10.jpg",
+      "reference": "source/05.webp",
+      "scene": "海边灯塔提灯",
+      "width": 2160,
+      "height": 4664,
+      "bytes": 2518283,
+      "md5": "45d377b2f7c128f17ce0db1b1e54e507",
+      "native": "704x1520",
+      "upscale": "EDSR x4 tiled super-resolution, resampled to 2160 px wide, 4:4:4 JPEG q95"
+    }
+  ]
+}
