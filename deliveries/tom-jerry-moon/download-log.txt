@@ -3,12 +3,17 @@ page 200 239125B title=登录 - rednote - share, connect, love initial_state=Tru
 page 200 239125B title=登录 - rednote - share, connect, love initial_state=True markers=0
 page 200 286475B title=rednote (小红书) - global lifestyle hub initial_state=True markers=0
 page 200 286475B title=rednote (小红书) - global lifestyle hub initial_state=True markers=0
+note page not served to this network (login wall); falling back to the image URLs read from the public note page
+found 5 unique note images
+image 1: variant unavailable (HTTPError)
+image 1: variant unavailable (HTTPError)
+image 1: variant unavailable (HTTPError)
+image 1: variant unavailable (HTTPError)
+image 1: variant unavailable (HTTPError)
+image 1: variant unavailable (HTTPError)
 Traceback (most recent call last):
-  File "/home/runner/work/craft-anything/craft-anything/tools/wallpaper-job/download_tom_jerry_moon.py", line 165, in <module>
+  File "/home/runner/work/craft-anything/craft-anything/tools/wallpaper-job/download_tom_jerry_moon.py", line 176, in <module>
     main()
-  File "/home/runner/work/craft-anything/craft-anything/tools/wallpaper-job/download_tom_jerry_moon.py", line 109, in main
-    page_url, html = fetch_page()
-                     ^^^^^^^^^^^^
-  File "/home/runner/work/craft-anything/craft-anything/tools/wallpaper-job/download_tom_jerry_moon.py", line 64, in fetch_page
-    raise RuntimeError(f'no note page reachable: {last}')
-RuntimeError: no note page reachable: None
+  File "/home/runner/work/craft-anything/craft-anything/tools/wallpaper-job/download_tom_jerry_moon.py", line 151, in main
+    raise RuntimeError(f'no valid image for item {index}')
+RuntimeError: no valid image for item 1
