@@ -1,0 +1,37 @@
+{
+  "status": "partial",
+  "account": "hukeying85",
+  "folders": {
+    "source": {
+      "id": "1CMrbosZo6tDT8uppiMDaR2LlY7UMnulg",
+      "name": "汤姆杰瑞-海上月-原片5张-2026-12-06",
+      "url": "https://drive.google.com/drive/folders/1CMrbosZo6tDT8uppiMDaR2LlY7UMnulg"
+    },
+    "replica": {
+      "id": "1ls144_1LD5puMfObZ24M0F-QCI4zMB03",
+      "name": "汤姆杰瑞-海上月-复刻4K-10张-2026-12-06",
+      "url": "https://drive.google.com/drive/folders/1ls144_1LD5puMfObZ24M0F-QCI4zMB03"
+    }
+  },
+  "uploaded_and_verified": [
+    {"name": "01-原片-厨房晨光-1080x1935.webp", "md5": "d9f89105b22fffbc1beab538cff92f82", "bytes": 151784},
+    {"name": "02-原片-窗前望月-1080x2339.webp", "md5": "f464e656f5e44f70510d1ad79b75a3f8", "bytes": 208312},
+    {"name": "03-原片-海边骑行-1080x2340.webp", "md5": "983aff4fda05330828b8f42cb4d6065c", "bytes": 267994},
+    {"name": "04-原片-客厅积木-1080x2340.webp", "md5": "7ea75500909d434d6326bda87a439ce6", "bytes": 245230}
+  ],
+  "pending": [
+    "05-原片-山顶牵手-1080x2340.webp",
+    "01-窗前望月-2160x4664.jpg",
+    "02-厨房晨光-2160x4664.jpg",
+    "03-海边骑行-2160x4664.jpg",
+    "04-客厅积木-2160x4664.jpg",
+    "05-山顶牵手-2160x4664.jpg",
+    "06-月下小舟-2160x4664.jpg",
+    "07-星空野餐-2160x4664.jpg",
+    "08-屋顶看月-2160x4664.jpg",
+    "09-雨夜窗边-2160x4664.jpg",
+    "10-灯塔守夜-2160x4664.jpg"
+  ],
+  "blocked_by": "Arena 上传限流：本回复内第 5 个文件起被拒绝（要求至少 15 秒后且不在同一回复内重试）",
+  "verification_method": "重新列出目标文件夹，逐个比对文件名、字节与 md5_checksum"
+}

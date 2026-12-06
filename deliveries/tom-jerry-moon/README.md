@@ -66,4 +66,5 @@
 - 原片：`汤姆杰瑞-海上月-原片5张-2026-12-06` — https://drive.google.com/drive/folders/1CMrbosZo6tDT8uppiMDaR2LlY7UMnulg
 - 复刻：`汤姆杰瑞-海上月-复刻4K-10张-2026-12-06` — https://drive.google.com/drive/folders/1ls144_1LD5puMfObZ24M0F-QCI4zMB03
 
-上传后重新列目录并逐项比对 MD5 的结果见 `cloud-status.json`。
+**当前云端状态（如实记录）**：原片 4/5 已上传并重新列目录核对 MD5（01–04 与本地一致），
+第 5 张因 Arena 上传限流被拒；10 张 4K 复刻尚未上传。明细与待传清单见 `cloud-status.json`，下一次回复继续补传。
